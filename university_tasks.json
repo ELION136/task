@@ -1,0 +1,23 @@
+{
+  "tasks": [
+    {
+      "id": "32341353-e4af-4f5b-abb1-92ffe79c5b6f",
+      "description": "gurme",
+      "completed": false,
+      "priority": "MEDIUM",
+      "category": "ESTUDIOS",
+      "subject": "propo",
+      "due_date": null,
+      "notes": "none",
+      "estimated_time": 60,
+      "created_at": "2025-09-07T16:46:30.424086",
+      "completed_at": null,
+      "notified": false
+    }
+  ],
+  "subjects": [
+    "propo"
+  ],
+  "last_saved": "2025-09-07T16:46:36.583305",
+  "version": "2.0"
+}
